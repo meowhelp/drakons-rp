@@ -307,7 +307,7 @@ img{max-width:100%;display:block}
   border:1px solid rgba(255,255,255,.06);
   background:
     linear-gradient(90deg, rgba(10,11,14,.72) 0%, rgba(10,11,14,.35) 100%),
-    url("assets/hero-gta.jpg") center/cover;
+    url("hero-gta.jpg") center/cover;
 }
 .launcher-mock-side{
   padding:24px 18px;background:rgba(10,11,14,.72);border-right:1px solid rgba(255,255,255,.06);
